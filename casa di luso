@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<title>Casa di Luso</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0b0b;
+    color: gold;
+    scroll-behavior: smooth;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 15px;
+    background: black;
+    border-bottom: 2px solid gold;
+    z-index: 1000;
+}
+
+nav a {
+    color: gold;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 0;
+    color: gold;
+    letter-spacing: 4px;
+}
+
+.hero p {
+    color: white;
+}
+
+/* INSTAGRAM GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #111;
+    border: 1px solid gold;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px gold;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card p {
+    text-align: center;
+    padding: 10px;
+    color: white;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid gold;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <h1>CASA DI LUSO</h1>
+    <p>Luxury Fake Concept Store</p>
+</section>
+
+<!-- SHOP (INSTAGRAM STYLE) -->
+<section id="shop">
+    <h2 style="text-align:center;">Our Collection</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30">
+            <p>Golden Watch - €499</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1601121141461-9d6647bca1ed">
+            <p>Luxury Ring - €299</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d">
+            <p>Diamond Necklace - €899</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611599537845-1c7aca0091c0">
+            <p>Gold Bracelet - €199</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083">
+            <p>Designer Sunglasses - €149</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f">
+            <p>Luxury Perfume - €120</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3">
+            <p>Leather Wallet - €89</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1617038260897-41a1f14a8ca0">
+            <p>Diamond Earrings - €399</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: casadiluso@luxury.fake</p>
+    <p>Instagram: @casadiluso</p>
+    <p>Concept Luxury Brand (School Project)</p>
+</section>
+
+<footer>
+    © 2026 Casa di Luso
+</footer>
+
+</body>
+</html>
